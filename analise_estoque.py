@@ -1,4 +1,3 @@
-import pandas as pd
 import tkinter as tk
 from tkinter import filedialog, messagebox
 import os
@@ -28,6 +27,7 @@ def tarefa_processamento():
         return
 
     try:
+        import pandas as pd
         df_gerencial = pd.read_excel(path_g)
         df_movimentacao = pd.read_excel(path_m)
 
