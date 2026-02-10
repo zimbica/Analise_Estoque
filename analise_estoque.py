@@ -98,9 +98,19 @@ entry_movimentacao = tk.Entry(frame_m, width=50, relief="flat", highlightthickne
 entry_movimentacao.pack(side=tk.LEFT, padx=5)
 tk.Button(frame_m, text="Procurar", command=selecionar_movimentacao, relief="groove").pack(side=tk.LEFT)
 
-btn_processar = tk.Button(root, text="GERAR RELATÓRIO FINAL", command=iniciar_processo, 
-                          bg="#2284d4", fg="white", font=("Arial", 11, "bold"), 
-                          height=2, width=30, relief="flat")
+btn_processar = tk.Button(
+    root,
+    text="GERAR RELATÓRIO FINAL",
+    command=iniciar_processo,
+    bg="#2284d4",
+    fg="white",
+    disabledforeground="white",
+    font=("Arial", 11, "bold"),
+    height=2,
+    width=30,
+    relief="flat"
+)
+
 btn_processar.pack(pady=30)
 
 root.mainloop()
